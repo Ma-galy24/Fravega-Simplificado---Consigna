@@ -1,0 +1,101 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\TRABAJOS TPS\\POO\\FRAVEGA\\fravega\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{54157245-845F-4A91-8E63-E0377B60BEE4}|fravega\\fravega.vbproj|e:\\trabajos tps\\poo\\fravega\\fravega\\fravega\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{54157245-845F-4A91-8E63-E0377B60BEE4}|fravega\\fravega.vbproj|solutionrelative:fravega\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54157245-845F-4A91-8E63-E0377B60BEE4}|fravega\\fravega.vbproj|E:\\TRABAJOS TPS\\POO\\FRAVEGA\\fravega\\fravega\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{54157245-845F-4A91-8E63-E0377B60BEE4}|fravega\\fravega.vbproj|solutionrelative:fravega\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54157245-845F-4A91-8E63-E0377B60BEE4}|fravega\\fravega.vbproj|E:\\TRABAJOS TPS\\POO\\FRAVEGA\\fravega\\fravega\\electro.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{54157245-845F-4A91-8E63-E0377B60BEE4}|fravega\\fravega.vbproj|solutionrelative:fravega\\electro.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54157245-845F-4A91-8E63-E0377B60BEE4}|fravega\\fravega.vbproj|E:\\TRABAJOS TPS\\POO\\FRAVEGA\\fravega\\fravega\\lavarropas.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{54157245-845F-4A91-8E63-E0377B60BEE4}|fravega\\fravega.vbproj|solutionrelative:fravega\\lavarropas.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54157245-845F-4A91-8E63-E0377B60BEE4}|fravega\\fravega.vbproj|E:\\TRABAJOS TPS\\POO\\FRAVEGA\\fravega\\fravega\\heladera.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{54157245-845F-4A91-8E63-E0377B60BEE4}|fravega\\fravega.vbproj|solutionrelative:fravega\\heladera.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.vb [Dise\u00F1o]",
+              "DocumentMoniker": "E:\\TRABAJOS TPS\\POO\\FRAVEGA\\fravega\\fravega\\Form1.vb",
+              "RelativeDocumentMoniker": "fravega\\Form1.vb",
+              "ToolTip": "E:\\TRABAJOS TPS\\POO\\FRAVEGA\\fravega\\fravega\\Form1.vb [Dise\u00F1o]",
+              "RelativeToolTip": "fravega\\Form1.vb [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-10T23:09:19.241Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "E:\\TRABAJOS TPS\\POO\\FRAVEGA\\fravega\\fravega\\Form1.vb",
+              "RelativeDocumentMoniker": "fravega\\Form1.vb",
+              "ToolTip": "E:\\TRABAJOS TPS\\POO\\FRAVEGA\\fravega\\fravega\\Form1.vb",
+              "RelativeToolTip": "fravega\\Form1.vb",
+              "ViewState": "AQIAAD8AAAAAAAAAAAAowAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-10T23:09:19.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Electro.vb",
+              "DocumentMoniker": "E:\\TRABAJOS TPS\\POO\\FRAVEGA\\fravega\\fravega\\Electro.vb",
+              "RelativeDocumentMoniker": "fravega\\Electro.vb",
+              "ToolTip": "E:\\TRABAJOS TPS\\POO\\FRAVEGA\\fravega\\fravega\\Electro.vb",
+              "RelativeToolTip": "fravega\\Electro.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-10T23:09:19.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Heladera.vb",
+              "DocumentMoniker": "E:\\TRABAJOS TPS\\POO\\FRAVEGA\\fravega\\fravega\\Heladera.vb",
+              "RelativeDocumentMoniker": "fravega\\Heladera.vb",
+              "ToolTip": "E:\\TRABAJOS TPS\\POO\\FRAVEGA\\fravega\\fravega\\Heladera.vb",
+              "RelativeToolTip": "fravega\\Heladera.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-10T23:09:19.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Lavarropas.vb",
+              "DocumentMoniker": "E:\\TRABAJOS TPS\\POO\\FRAVEGA\\fravega\\fravega\\Lavarropas.vb",
+              "RelativeDocumentMoniker": "fravega\\Lavarropas.vb",
+              "ToolTip": "E:\\TRABAJOS TPS\\POO\\FRAVEGA\\fravega\\fravega\\Lavarropas.vb",
+              "RelativeToolTip": "fravega\\Lavarropas.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-10T23:09:19.317Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

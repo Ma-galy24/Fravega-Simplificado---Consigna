@@ -1,0 +1,36 @@
+E:\TRABAJOS TPS\POO\FRAVEGA\fravega\fravega\bin\Debug\fravega.exe.config
+E:\TRABAJOS TPS\POO\FRAVEGA\fravega\fravega\bin\Debug\fravega.exe
+E:\TRABAJOS TPS\POO\FRAVEGA\fravega\fravega\bin\Debug\fravega.pdb
+E:\TRABAJOS TPS\POO\FRAVEGA\fravega\fravega\bin\Debug\fravega.xml
+E:\TRABAJOS TPS\POO\FRAVEGA\fravega\fravega\obj\Debug\fravega.vbproj.AssemblyReference.cache
+E:\TRABAJOS TPS\POO\FRAVEGA\fravega\fravega\obj\Debug\fravega.Form1.resources
+E:\TRABAJOS TPS\POO\FRAVEGA\fravega\fravega\obj\Debug\fravega.Resources.resources
+E:\TRABAJOS TPS\POO\FRAVEGA\fravega\fravega\obj\Debug\fravega.vbproj.GenerateResource.cache
+E:\TRABAJOS TPS\POO\FRAVEGA\fravega\fravega\obj\Debug\fravega.vbproj.CoreCompileInputs.cache
+E:\TRABAJOS TPS\POO\FRAVEGA\fravega\fravega\obj\Debug\fravega.exe
+E:\TRABAJOS TPS\POO\FRAVEGA\fravega\fravega\obj\Debug\fravega.xml
+E:\TRABAJOS TPS\POO\FRAVEGA\fravega\fravega\obj\Debug\fravega.pdb
+D:\TRABAJOS TPS\POO\FRAVEGA\fravega\fravega\bin\Debug\fravega.exe.config
+D:\TRABAJOS TPS\POO\FRAVEGA\fravega\fravega\bin\Debug\fravega.exe
+D:\TRABAJOS TPS\POO\FRAVEGA\fravega\fravega\bin\Debug\fravega.pdb
+D:\TRABAJOS TPS\POO\FRAVEGA\fravega\fravega\bin\Debug\fravega.xml
+D:\TRABAJOS TPS\POO\FRAVEGA\fravega\fravega\obj\Debug\fravega.vbproj.AssemblyReference.cache
+D:\TRABAJOS TPS\POO\FRAVEGA\fravega\fravega\obj\Debug\fravega.Form1.resources
+D:\TRABAJOS TPS\POO\FRAVEGA\fravega\fravega\obj\Debug\fravega.Resources.resources
+D:\TRABAJOS TPS\POO\FRAVEGA\fravega\fravega\obj\Debug\fravega.vbproj.GenerateResource.cache
+D:\TRABAJOS TPS\POO\FRAVEGA\fravega\fravega\obj\Debug\fravega.vbproj.CoreCompileInputs.cache
+D:\TRABAJOS TPS\POO\FRAVEGA\fravega\fravega\obj\Debug\fravega.exe
+D:\TRABAJOS TPS\POO\FRAVEGA\fravega\fravega\obj\Debug\fravega.xml
+D:\TRABAJOS TPS\POO\FRAVEGA\fravega\fravega\obj\Debug\fravega.pdb
+E:\TRABAJOS TPS\POO\FRAVEGA - sobreescritura\fravega\fravega\bin\Debug\fravega.exe.config
+E:\TRABAJOS TPS\POO\FRAVEGA - sobreescritura\fravega\fravega\bin\Debug\fravega.exe
+E:\TRABAJOS TPS\POO\FRAVEGA - sobreescritura\fravega\fravega\bin\Debug\fravega.pdb
+E:\TRABAJOS TPS\POO\FRAVEGA - sobreescritura\fravega\fravega\bin\Debug\fravega.xml
+E:\TRABAJOS TPS\POO\FRAVEGA - sobreescritura\fravega\fravega\obj\Debug\fravega.vbproj.AssemblyReference.cache
+E:\TRABAJOS TPS\POO\FRAVEGA - sobreescritura\fravega\fravega\obj\Debug\fravega.Form1.resources
+E:\TRABAJOS TPS\POO\FRAVEGA - sobreescritura\fravega\fravega\obj\Debug\fravega.Resources.resources
+E:\TRABAJOS TPS\POO\FRAVEGA - sobreescritura\fravega\fravega\obj\Debug\fravega.vbproj.GenerateResource.cache
+E:\TRABAJOS TPS\POO\FRAVEGA - sobreescritura\fravega\fravega\obj\Debug\fravega.vbproj.CoreCompileInputs.cache
+E:\TRABAJOS TPS\POO\FRAVEGA - sobreescritura\fravega\fravega\obj\Debug\fravega.exe
+E:\TRABAJOS TPS\POO\FRAVEGA - sobreescritura\fravega\fravega\obj\Debug\fravega.xml
+E:\TRABAJOS TPS\POO\FRAVEGA - sobreescritura\fravega\fravega\obj\Debug\fravega.pdb
